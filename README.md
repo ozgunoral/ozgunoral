@@ -1,12 +1,8 @@
 # Hi, I'm Özgün 👋
 
-I'm a sales engineer who builds custom analytics and AI/ML solutions, and I use the cloud to turn them into real business value.
+I am a sales engineer with a passion for creating custom-tailored analytics and AI/ML solutions. I deliver business value by leveraging the power of the cloud.
 
-### What you'll find here
-Small projects, experiments and tools around data, machine learning and cloud, built mostly to learn by doing.
-
-### Off the clock
-I like foraging, composting, disc golf, museums, independent graphic novels, Eurovision, re-watching old movies and making music videos. I also enjoy the internet, teaching myself new things, people-watching and some fairly obsessive cleaning.
+I love the internet, foraging, autodidactism, composting, people-watching, obsessive cleaning, museums, independent graphic novels, Eurovision, disc golf, re-watching old movies, and making music videos.
 
 ### Find me
 [LinkedIn](https://www.linkedin.com/in/ozgunoral/)
